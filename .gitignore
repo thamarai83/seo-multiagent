@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+seo_multi_agent/storage/states/*.json
+seo_multi_agent/storage/states/*.tmp
+seo_multi_agent/storage/articles/*.md
+
